@@ -10,7 +10,7 @@
 
 /* 1. Theme variables & clean reset */
 :root {
-  --text: darkblue;
+  --text: #002C66;
   --surface: #ffffff;
   --bg: #f8fafc;
   --muted: #475569;
