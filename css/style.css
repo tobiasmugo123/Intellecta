@@ -8,7 +8,6 @@
     color: var(--bg)
 }
 
-/* 1. Theme variables & clean reset */
 :root {
   --text: #002C66;
   --surface: #ffffff;
@@ -34,6 +33,7 @@ h1, h2, h3, h4, h5, h6,
   font-weight: 700;
   line-height: 1.25;
 }
+
 a {
     font-family: 'Inter';
     color:gold;
