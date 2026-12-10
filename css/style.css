@@ -10,7 +10,7 @@
 
 /* 1. Theme variables & clean reset */
 :root {
-  --text: #04194d;
+  --text: #021033;
   --surface: #ffffff;
   --bg: #f8fafc;
   --muted: #475569;
@@ -36,7 +36,7 @@ h1, h2, h3, h4, h5, h6,
 }
 a {
     font-family: 'Inter';
-    color:gold
+    color:gold;
 }
 table {
   border-collapse: separate;
@@ -88,7 +88,8 @@ tbody tr:last-child td {
   margin: 0;              
   padding: 0;
   gap: 85px;              
-  font-size: 15px
+  font-size: 15px;
+  font-family:'Inter'
 }
 
 #nav-list a {
