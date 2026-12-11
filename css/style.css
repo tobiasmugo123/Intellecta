@@ -112,3 +112,7 @@ tbody tr:last-child td {
   padding-left: 1rem;
   margin: 1.5rem 0;
 }
+#figure {
+  width: 1028px;
+  height: 784px;
+}
