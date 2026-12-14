@@ -3,150 +3,199 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="[One-sentence description of this page]" />
+  <meta name="description" content="How Intellecta is run: what it stands for, who does what, how decisions are made, how content is checked, and what is still to be determined." />
+  <meta name="theme-color" content="#00193a" />
   <title>Governance | Intellecta</title>
-  <!-- Paths assume a page two levels deep (pages/general/ or pages/Calculus_1/). One level deep: use ../ instead of ../../ -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300193a'/%3E%3Ctext x='32' y='46' font-size='42' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='gold'%3EI%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lato:wght@700&amp;display=swap" />
   <link rel="stylesheet" href="../../css/style.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&family=Lato:wght@700&display=swap" />
 </head>
 <body id="top">
 
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <header class="navbar">
+    <a href="../../index.html" class="brand">Intellecta</a>
     <nav aria-label="Main navigation">
       <ul id="nav-list">
-        <li><a href="../../index.html" class="brand">Intellecta</a></li>
-        <li><a href="../../pages/general/contribute.html">Contributing</a></li>
-        <li><a href="../../pages/general/discussion.html">Discussion</a></li>
-        <li><a href="../../pages/general/library.html">Library</a></li>
-        <li><a href="../../pages/general/governance.html">Governance</a></li>
-        <li><a href="../../pages/general/achievements.html">Achievements</a></li>
-        <li><a href="../../pages/general/mission.html">Our Mission</a></li>
-        <li><a href="../../pages/general/license.html">License</a></li>
-        <li> <a href="pages\general\socials_contacts.html">Socials and Contacts</a></li>
+        <li><a href="contribute.html">Contributing</a></li>
+        <li><a href="discussion.html" data-planned="Discussion">Discussion</a></li>
+        <li><a href="library.html" data-planned="Library">Library</a></li>
+        <li><a href="governance.html" aria-current="page">Governance</a></li>
+        <li><a href="achievements.html" data-planned="Achievements">Achievements</a></li>
+        <li><a href="mission.html" data-planned="Our Mission">Our Mission</a></li>
+        <li><a href="license.html" data-planned="License">License</a></li>
+        <li><a href="socials_contacts.html" data-planned="Socials and Contacts">Socials and Contacts</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1">
 
-    <!-- Hero: required, holds the only h1 -->
-    <section class="hero">
-      <h1 id="title">[Page Title]</h1>
-      <p>[Short introduction]</p>
-      <a href="[path/to/page.html]" class="btn-primary">[Primary button]</a>
-      <a href="[path/to/page.html]" class="btn-secondary">[Secondary button]</a>
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">Governance</h1>
+      <p class="lead">
+        Intellecta is owned and controlled by the project owner. People create content for Intellecta. This page
+        describes current practice and areas still to be decided.
+      </p>
     </section>
 
-    <!-- Sections below are optional patterns: keep what the page needs. All ids must be unique. -->
-
-    <!-- Pattern: card catalog with chooser -->
-    <section id="[catalog-id]" class="catalog" aria-labelledby="[catalog-heading-id]">
-      <h2 id="[catalog-heading-id]">[Section heading]</h2>
-      <p>[Section introduction]</p>
-
-      <div class="course-grid">
-        <article class="pathways">
-          <h3>[Card title]</h3>
-          <p>[Card description]</p>
-          <p class="pathway-reward">[Reward or note line]</p>
-          <a href="[path/to/page.html]">[Link text] &rarr;</a>
-        </article>
-      </div>
-
-      <form action="[path/to/page.html]" method="get" class="pathway-chooser">
-        <fieldset>
-          <legend>[Question]</legend>
-          <label for="[select-id]">[Label]</label>
-          <select id="[select-id]" name="[field-name]">
-            <option value="[value-1]">[Option 1]</option>
-            <option value="[value-2]">[Option 2]</option>
-          </select>
-          <button type="submit">[Button text]</button>
-        </fieldset>
-      </form>
-    </section>
-
-    <!-- Pattern: library drop-downs -->
-    <section id="[library-id]" class="library" aria-labelledby="[library-heading-id]">
-      <h2 id="[library-heading-id]">[Section heading]</h2>
-      <p>[Section introduction]</p>
-
-      <details>
-        <summary>[Group name] ([count])</summary>
-        <ul>
-          <li><a href="[path/to/page.html]">[Built item]</a></li>
-          <li>[Unbuilt item, no link]</li>
-        </ul>
-      </details>
-
-      <p><a href="[path/to/page.html]" class="btn-secondary">[Button text]</a></p>
-    </section>
-
-    <!-- Pattern: explanatory section -->
-    <section id="[how-id]" class="how-it-works" aria-labelledby="[how-heading-id]">
-      <h2 id="[how-heading-id]">[Section heading]</h2>
-      <p>[Section introduction]</p>
-
-      <h3>[Subheading]</h3>
-      <ol>
-        <li><strong>[Term]:</strong> [explanation]</li>
-      </ol>
-
-      <dl>
-        <dt><strong>[Term]</strong></dt>
-        <dd>[Definition]</dd>
-      </dl>
-
+    <section id="principles" aria-labelledby="principles-heading">
+      <h2 id="principles-heading">What Intellecta Stands For</h2>
+      <p>
+        Intellecta aims to be managed (like a non-profit organization such as Wikipedia) with content created by, and
+        for, the community. Below are key principles which underpin Intellecta.
+      </p>
       <ul>
-        <li><strong>[Term]:</strong> [explanation]</li>
+        <li><strong>Free</strong> &ndash; Intellecta provides free online learning resources.</li>
+        <li><strong>Community owned</strong> &ndash; Intellecta pages are created by members of the community.</li>
+        <li><strong>Transparent</strong> &ndash; All Intellecta pages will show whether they are in draft form, or are Reviewed/Verified. Unfinished pages will indicate this.</li>
+        <li><strong>Skill recognized</strong> &ndash; Recognition is based solely on showing skills (not speed &ndash; or number of sessions completed).</li>
+        <li><strong>Accessible</strong> &ndash; Features such as keyboard access, text alternatives, image alt text and semantic HTML are included as standard &ndash; rather than being optional add-ons.</li>
+        <li><strong>Correct</strong> &ndash; Correct math and science information takes priority above all other considerations.</li>
       </ul>
     </section>
 
-    <!-- Pattern: table and drop-down list -->
-    <section id="[achievements-id]" class="achievements" aria-labelledby="[achievements-heading-id]">
-      <h2 id="[achievements-heading-id]">[Section heading]</h2>
-      <p>[Section introduction]</p>
+    <section id="roles" aria-labelledby="roles-heading">
+      <h2 id="roles-heading">Who Does What?</h2>
+      <p>
+        Below are the different roles within Intellecta together with a description of their role (current practice
+        is shown).
+      </p>
+      <div class="table-wrap">
+        <table>
+          <caption>Roles in Intellecta and current practice</caption>
+          <thead>
+            <tr>
+              <th scope="col">Role</th>
+              <th scope="col">Role description</th>
+              <th scope="col">Current practice</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Project owner</th>
+              <td>Owns Intellecta. Makes decisions regarding what is published.</td>
+              <td>Reviews submitted content.</td>
+            </tr>
+            <tr>
+              <th scope="row">Contributor</th>
+              <td>Creates learning resources (lessons, activities and error corrections).</td>
+              <td>Submits completed content for project owner to review.</td>
+            </tr>
+            <tr>
+              <th scope="row">Reviewer</th>
+              <td>Reviews mathematics, ease of understanding and presentation of content prior to labeling as Reviewed or Verified.</td>
+              <td>Currently the project owner. Further reviewers will be appointed &ndash; method of selection to be determined.</td>
+            </tr>
+            <tr>
+              <th scope="row">Learner</th>
+              <td>Uses Intellecta. Notifies us of any incorrect or ambiguous information.</td>
+              <td>Every Intellecta page will include a facility to report issues.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-      <table>
-        <caption>[Table caption]</caption>
-        <thead>
-          <tr>
-            <th scope="col">[Column 1]</th>
-            <th scope="col">[Column 2]</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">[Row label]</th>
-            <td>[Cell]</td>
-          </tr>
-        </tbody>
-      </table>
+    <section id="decisions" aria-labelledby="decisions-heading">
+      <h2 id="decisions-heading">Decision Making</h2>
+      <p>
+        Currently decisions regarding what is published on Intellecta are made by the project owner (after
+        considering views from those submitting content). Eventually greater involvement by contributors in decision
+        making is targeted as Intellecta develops. Currently:
+      </p>
+
+      <h3>Confirmed</h3>
+      <ul>
+        <li>Intellecta is owned by, and decisions on what is published are made by, the project owner.</li>
+        <li>Contributors submit completed content to the project owner for review.</li>
+        <li>All lessons are structured in the same way (concept, example, generalization and activity &ndash; with optional further information).</li>
+        <li>Recognition is never given for speed or numbers of sessions completed.</li>
+        <li>Intellecta remains free.</li>
+      </ul>
+
+      <h3>To be determined</h3>
+      <ul>
+        <li>Method for appointing and training further reviewers.</li>
+        <li>Means for allowing contributors to more fully participate in decision making.</li>
+        <li>Determining both the license for Intellecta and how contributors are recognized &ndash; details for this will appear on the <a href="license.html" data-planned="License">License</a> page.</li>
+        <li>Method for resolving differing views on content.</li>
+        <li>Whether, and what form of, further formal structure will be put in place for Intellecta.</li>
+      </ul>
+    </section>
+
+    <section id="content-review" aria-labelledby="review-heading">
+      <h2 id="review-heading">Checking Content</h2>
+      <dl class="roles">
+        <dt>Draft</dt>
+        <dd>Content written in the correct lesson format but not yet checked by anyone else.</dd>
+        <dt>Reviewed</dt>
+        <dd>Checked (by someone other than the author) for mathematics, ease of understanding and presentation. For now this is done by the project owner.</dd>
+        <dt>Verified</dt>
+        <dd>Double-checked (beyond the Reviewed stage) so that learners can rely most heavily upon this content. Details of how content is verified as Verified will be determined.</dd>
+      </dl>
+      <p>
+        If errors are identified in published Intellecta content then an Error Correction can be requested to correct
+        them. Error corrections are also checked in the same way as new content. Full details of how to submit content
+        for checking are given on the <a href="contribute.html">&lsquo;contributing&rsquo;</a> page.
+      </p>
+    </section>
+
+    <section id="growth" aria-labelledby="growth-heading">
+      <h2 id="growth-heading">Intellecta Development</h2>
+      <p>
+        Intellecta develops course-by-course. Phase 1 includes Calculus I and Classical Physics. Following this, one
+        model course will be developed for each area &ndash; to provide a clear template for adding further courses in
+        each area. Additional areas (for instance biology) will be added at a later stage.
+      </p>
+    </section>
+
+    <section id="changes" aria-labelledby="changes-heading">
+      <h2 id="changes-heading">Updating This Page</h2>
+      <p>
+        As decisions are made, this page will be updated. The <a href="contribute.html">&lsquo;contributing&rsquo;</a>
+        and <a href="license.html" data-planned="License">License</a> pages will also be updated to ensure they remain
+        consistent with this page.
+      </p>
+    </section>
+
+    <section id="faq" class="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Governance Questions</h2>
 
       <details>
-        <summary>[Drop-down title]</summary>
-        <ul>
-          <li>[Item]</li>
-        </ul>
+        <summary>Who owns Intellecta?</summary>
+        <p>
+          Intellecta is owned by the project owner. Community members create Intellecta content. Intellecta aims to be
+          managed in a similar way to non-profit organizations such as Wikipedia.
+        </p>
       </details>
-    </section>
-
-    <!-- Pattern: mission / about -->
-    <section id="[about-id]" class="mission" aria-labelledby="[about-heading-id]">
-      <h2 id="[about-heading-id]">[Section heading]</h2>
-      <p>[Paragraph]</p>
-      <p><a href="[path/to/page.html]" class="btn-secondary">[Button text]</a></p>
-    </section>
-
-    <!-- Pattern: FAQ -->
-    <section id="[faq-id]" class="faq" aria-labelledby="[faq-heading-id]">
-      <h2 id="[faq-heading-id]">[Section heading]</h2>
 
       <details>
-        <summary>[Question]</summary>
-        <p>[Answer]</p>
+        <summary>Who decides what is published?</summary>
+        <p>
+          Currently decisions on what is published are made by the project owner (after considering submissions made
+          by contributors).
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I be a reviewer?</summary>
+        <p>
+          At present this isn&rsquo;t possible. However further reviewers will be appointed &ndash; details of how they
+          will be selected are to be determined. Submitting high quality content now will help prepare you for when
+          this becomes possible.
+        </p>
+      </details>
+
+      <details>
+        <summary>Will I retain acknowledgment for my contributions?</summary>
+        <p>
+          Details on both licenses and acknowledgment for content are to be determined. Details will be provided on
+          the <a href="license.html" data-planned="License">License</a> page.
+        </p>
       </details>
     </section>
 
@@ -154,18 +203,19 @@
 
   <footer>
     <nav aria-label="Footer navigation">
-      <a href="../../pages/general/contribute.html">Contributing</a>
-      <a href="../../pages/general/discussion.html">Discussion</a>
-      <a href="../../pages/general/library.html">Library</a>
-      <a href="../../pages/general/governance.html">Governance</a>
-      <a href="../../pages/general/achievements.html">Achievements</a>
-      <a href="../../pages/general/mission.html">Our Mission</a>
-      <a href="../../pages/general/license.html">License</a>
-      <a href="pages\general\socials_contacts.html">Socials and Contacts</a>
+      <a href="contribute.html">Contributing</a>
+      <a href="discussion.html" data-planned="Discussion">Discussion</a>
+      <a href="library.html" data-planned="Library">Library</a>
+      <a href="governance.html">Governance</a>
+      <a href="achievements.html" data-planned="Achievements">Achievements</a>
+      <a href="mission.html" data-planned="Our Mission">Our Mission</a>
+      <a href="license.html" data-planned="License">License</a>
+      <a href="socials_contacts.html" data-planned="Socials and Contacts">Socials and Contacts</a>
       <a href="#top">Back to top</a>
     </nav>
-    <p>&copy; 2026 Intellecta. Built by the curious, made for the curious</p>
+    <p>&copy; 2026 Intellecta. Built by the curious, made for the curious.</p>
   </footer>
 
+  <script src="../../js/general/coming_soon.js" data-join="contribute.html" defer></script>
 </body>
 </html>

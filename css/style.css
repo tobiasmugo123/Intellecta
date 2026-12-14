@@ -1,4 +1,10 @@
+/* =========================================================
+   Intellecta | Fueling Curiosity
+   One shared stylesheet. Navy base, gold for titles,
+   slogans and links, blue for the main buttons.
+   ========================================================= */
 
+/* ---------- Palette ---------- */
 :root {
   --text: #00193a;
   --surface: #ffffff;
@@ -14,7 +20,7 @@
   --soft: #cbd5e1;
 }
 
-
+/* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
@@ -42,7 +48,7 @@ body {
 main > section { padding: 2.5rem 0; border-top: 1px solid var(--line); }
 main > section.hero { border-top: none; }
 
-
+/* anchor targets land with a little room above them */
 #glance, #courses, #library, #how-it-works, #achievements, #potential, #status,
 #about, #contribute, #discussion, #faq,
 #help-needed, #ways-to-help, #lesson-format, #how-it-moves, #standards,
@@ -53,6 +59,7 @@ main section > ul,
 main section > ol,
 main details > p { max-width: 46em; }
 
+/* ---------- Headers ---------- */
 h1, h2, h3, h4, h5, h6,
 .brand {
   font-family: "Lato", "Helvetica Neue", Arial, sans-serif;
@@ -106,7 +113,7 @@ li::marker { color: gold; }
 }
 .skip-link:focus { left: 8px; color: #000; }
 
-
+/* ---------- Buttons ---------- */
 button,
 .btn-primary,
 .btn-secondary {
@@ -139,6 +146,7 @@ button {
 .btn-secondary:hover,
 button:hover { background: rgba(255, 215, 0, 0.12); }
 
+/* ---------- Navbar ---------- */
 .navbar {
   display: flex;
   flex-wrap: wrap;
@@ -493,6 +501,26 @@ main > #discussion { margin: 1rem 0; }
 .steps strong { color: gold; }
 
 .contact { font-weight: 600; }
+
+/* governance page */
+#principles, #roles, #decisions, #content-review, #growth, #changes { scroll-margin-top: 1.5rem; }
+#principles-heading, #roles-heading, #decisions-heading, #review-heading,
+#growth-heading, #changes-heading {
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--line);
+}
+
+/* mission and license pages */
+#why-we-exist, #beliefs, #for-whom, #how-we-teach, #future, #closing,
+#short-version, #covered, #recognizing, #external, #authors, #submitting,
+#license-queries, #license-note { scroll-margin-top: 1.5rem; }
+#why-heading, #beliefs-heading, #whom-heading, #teach-heading, #future-heading,
+#short-heading, #covered-heading, #recognize-heading, #external-heading,
+#authors-heading, #submitting-heading, #queries-heading, #note-heading {
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--line);
+}
+pre.credit { white-space: pre-wrap; }
 
 /* ---------- "Not built yet" dialog (js/shared/coming_soon.js) ---------- */
 dialog.soon {

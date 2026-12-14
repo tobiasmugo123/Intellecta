@@ -3,169 +3,190 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="[One-sentence description of this page]" />
-  <title>[Page Name] | Intellecta</title>
-  <!-- Paths assume a page two levels deep (pages/general/ or pages/Calculus_1/). One level deep: use ../ instead of ../../ -->
+  <meta name="description" content="How Intellecta educational resources may be used: licensed under CC BY-SA 4.0, with a plain-language summary and common questions." />
+  <meta name="theme-color" content="#00193a" />
+  <title>License | Intellecta</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300193a'/%3E%3Ctext x='32' y='46' font-size='42' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='gold'%3EI%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lato:wght@700&amp;display=swap" />
   <link rel="stylesheet" href="../../css/style.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&family=Lato:wght@700&display=swap" />
 </head>
 <body id="top">
 
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <header class="navbar">
+    <a href="../../index.html" class="brand">Intellecta</a>
     <nav aria-label="Main navigation">
       <ul id="nav-list">
-        <li><a href="../../index.html" class="brand">Intellecta</a></li>
-        <li><a href="../../pages/general/contribute.html">Contributing</a></li>
-        <li><a href="../../pages/general/discussion.html">Discussion</a></li>
-        <li><a href="../../pages/general/library.html">Library</a></li>
-        <li><a href="../../pages/general/governance.html">Governance</a></li>
-        <li><a href="../../pages/general/achievements.html">Achievements</a></li>
-        <li><a href="../../pages/general/mission.html">Our Mission</a></li>
-        <li><a href="../../pages/general/license.html">License</a></li>
-        <li> <a href="pages\general\socials_contacts.html">Socials and Contacts</a></li>
+        <li><a href="contribute.html">Contributing</a></li>
+        <li><a href="discussion.html" data-planned="Discussion">Discussion</a></li>
+        <li><a href="library.html" data-planned="Library">Library</a></li>
+        <li><a href="governance.html">Governance</a></li>
+        <li><a href="achievements.html" data-planned="Achievements">Achievements</a></li>
+        <li><a href="mission.html">Our Mission</a></li>
+        <li><a href="license.html" aria-current="page">License</a></li>
+        <li><a href="socials_contacts.html" data-planned="Socials and Contacts">Socials and Contacts</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1">
 
-    <!-- Hero: required, holds the only h1 -->
-    <section class="hero">
-      <h1 id="title">[Page Title]</h1>
-      <p>[Short introduction]</p>
-      <a href="[path/to/page.html]" class="btn-primary">[Primary button]</a>
-      <a href="[path/to/page.html]" class="btn-secondary">[Secondary button]</a>
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">License</h1>
+      <p class="lead">
+        All Intellecta educational resources (lessons, practice questions, solutions etc.) are made available under a
+        Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license. Below is a simplified
+        explanation of this license. For the complete license details please refer to:
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">creativecommons.org/licenses/by-sa/4.0/legalcode</a>
+      </p>
     </section>
 
-    <!-- Sections below are optional patterns: keep what the page needs. All ids must be unique. -->
-
-    <!-- Pattern: card catalog with chooser -->
-    <section id="[catalog-id]" class="catalog" aria-labelledby="[catalog-heading-id]">
-      <h2 id="[catalog-heading-id]">[Section heading]</h2>
-      <p>[Section introduction]</p>
-
-      <div class="course-grid">
-        <article class="pathways">
-          <h3>[Card title]</h3>
-          <p>[Card description]</p>
-          <p class="pathway-reward">[Reward or note line]</p>
-          <a href="[path/to/page.html]">[Link text] &rarr;</a>
-        </article>
-      </div>
-
-      <form action="[path/to/page.html]" method="get" class="pathway-chooser">
-        <fieldset>
-          <legend>[Question]</legend>
-          <label for="[select-id]">[Label]</label>
-          <select id="[select-id]" name="[field-name]">
-            <option value="[value-1]">[Option 1]</option>
-            <option value="[value-2]">[Option 2]</option>
-          </select>
-          <button type="submit">[Button text]</button>
-        </fieldset>
-      </form>
-    </section>
-
-    <!-- Pattern: library drop-downs -->
-    <section id="[library-id]" class="library" aria-labelledby="[library-heading-id]">
-      <h2 id="[library-heading-id]">[Section heading]</h2>
-      <p>[Section introduction]</p>
-
-      <details>
-        <summary>[Group name] ([count])</summary>
-        <ul>
-          <li><a href="[path/to/page.html]">[Built item]</a></li>
-          <li>[Unbuilt item, no link]</li>
-        </ul>
-      </details>
-
-      <p><a href="[path/to/page.html]" class="btn-secondary">[Button text]</a></p>
-    </section>
-
-    <!-- Pattern: explanatory section -->
-    <section id="[how-id]" class="how-it-works" aria-labelledby="[how-heading-id]">
-      <h2 id="[how-heading-id]">[Section heading]</h2>
-      <p>[Section introduction]</p>
-
-      <h3>[Subheading]</h3>
-      <ol>
-        <li><strong>[Term]:</strong> [explanation]</li>
-      </ol>
-
-      <dl>
-        <dt><strong>[Term]</strong></dt>
-        <dd>[Definition]</dd>
-      </dl>
-
+    <section id="short-version" aria-labelledby="short-heading">
+      <h2 id="short-heading">The Short Version</h2>
+      <h3>Permitted to:</h3>
       <ul>
-        <li><strong>[Term]:</strong> [explanation]</li>
+        <li><strong>Share</strong> &ndash; copy and distribute (in any format).</li>
+        <li><strong>Adapt</strong> &ndash; modify and/or create new works (including for commercial purposes).</li>
+      </ul>
+      <h3>Provided that:</h3>
+      <ul>
+        <li>You recognize Intellecta (and its authors) and provide a link to this license information. Indicate whether or not you have modified the original resource.</li>
+        <li>Any adapted, modified or new works are also shared under the same license (or an equivalent license) &ndash; CC BY-SA 4.0.</li>
+        <li>You do not impose further limitations on what others can do (beyond those specified by the license).</li>
       </ul>
     </section>
 
-    <!-- Pattern: table and drop-down list -->
-    <section id="[achievements-id]" class="achievements" aria-labelledby="[achievements-heading-id]">
-      <h2 id="[achievements-heading-id]">[Section heading]</h2>
-      <p>[Section introduction]</p>
+    <section id="covered" aria-labelledby="covered-heading">
+      <h2 id="covered-heading">What Is Covered</h2>
+      <ul>
+        <li>Intellecta lessons (articles, examples and generalizations).</li>
+        <li>Practice questions &ndash; including hints and solutions.</li>
+        <li>Interactive graphics.</li>
+        <li>Intellecta-specific images and diagrams.</li>
+        <li>Other Intellecta resources.</li>
+      </ul>
+    </section>
 
-      <table>
-        <caption>[Table caption]</caption>
-        <thead>
-          <tr>
-            <th scope="col">[Column 1]</th>
-            <th scope="col">[Column 2]</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">[Row label]</th>
-            <td>[Cell]</td>
-          </tr>
-        </tbody>
-      </table>
+    <section id="recognizing" aria-labelledby="recognize-heading">
+      <h2 id="recognize-heading">How to Recognize Intellecta</h2>
+      <p>Something like the following can be used (inserting relevant details):</p>
+      <pre class="credit"><code>[Lesson name] &ndash; by Intellecta (authors) &ndash; CC BY-SA 4.0 license. Available at [web page address]. Modified: [any modifications &ndash; or &lsquo;none&rsquo;].</code></pre>
+    </section>
+
+    <section id="external" aria-labelledby="external-heading">
+      <h2 id="external-heading">External Material</h2>
+      <p>
+        Resources not authored by Intellecta authors are not covered by this license (unless stated otherwise).
+        External resources will however always be recognized and their licenses indicated. For instance, the quotation
+        from Aristotle on the <a href="mission.html">&lsquo;Mission&rsquo;</a> page is taken from an old source &ndash;
+        which is in the public domain. Similarly, the Inter and Lato fonts used on Intellecta are obtained from Google
+        Fonts &ndash; which are also available under open source licenses.
+      </p>
+    </section>
+
+    <section id="authors" aria-labelledby="authors-heading">
+      <h2 id="authors-heading">Authors</h2>
+      <p>
+        When you author resources for Intellecta you make them available under a CC BY-SA 4.0 license for everyone to
+        use. Under this license, anyone re-using Intellecta resources must recognize both Intellecta and its authors.
+        Details of how authors are recognized on Intellecta web pages will be established and then updated on this page.
+      </p>
+    </section>
+
+    <section id="submitting" aria-labelledby="submitting-heading">
+      <h2 id="submitting-heading">Contributing</h2>
+      <p>
+        When contributing resources to Intellecta you confirm that you either authored them, or have permission to
+        share them. You also confirm that they can be made available under the CC BY-SA 4.0 license. Please do not
+        submit resources (text, questions and images) sourced from books, courses and/or websites unless you are sure
+        that these can be made available under CC BY-SA 4.0 (as permitted by their license).
+      </p>
+    </section>
+
+    <section id="license-queries" class="faq" aria-labelledby="queries-heading">
+      <h2 id="queries-heading">License-Related Queries</h2>
 
       <details>
-        <summary>[Drop-down title]</summary>
-        <ul>
-          <li>[Item]</li>
-        </ul>
+        <summary>Can I use Intellecta in my teaching?</summary>
+        <p>
+          Yes. You can use Intellecta resources (for instance displaying them, printing them and providing links to
+          them) for teaching your students. If you copy or amend Intellecta resources you must recognize Intellecta and
+          share your amended version under a CC BY-SA 4.0 license.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I copy Intellecta resources?</summary>
+        <p>
+          Yes. Again recognize Intellecta (and provide a link to the license). Indicate whether or not you have amended
+          Intellecta resources. Share your copy under a CC BY-SA 4.0 license.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I translate Intellecta resources?</summary>
+        <p>
+          Yes. As translation constitutes an adaptation, the same rules apply. Recognize Intellecta and state that you
+          have translated (and any other amendments that you have made). Share your translation under a CC BY-SA 4.0
+          license.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I use Intellecta for commercial purposes?</summary>
+        <p>Yes &ndash; provided you comply with the license conditions.</p>
+      </details>
+
+      <details>
+        <summary>Can I avoid recognizing Intellecta and/or alter the license?</summary>
+        <p>
+          No. Recognition of Intellecta is mandatory. Adaptations must also continue to be shared under a CC BY-SA 4.0
+          (or equivalent) license.
+        </p>
+      </details>
+
+      <details>
+        <summary>To whom should I seek permission?</summary>
+        <p>
+          For actions permitted under this license no further permissions are required. For other actions please
+          contact the Intellecta project owner (see the
+          <a href="socials_contacts.html" data-planned="Socials and Contacts">Socials and Contacts</a> page for details).
+        </p>
+        <!-- OPTIONAL: add direct contact details here, for example:
+             <p class="contact">Email <a href="mailto:you@example.com">you@example.com</a></p> -->
       </details>
     </section>
 
-    <!-- Pattern: mission / about -->
-    <section id="[about-id]" class="mission" aria-labelledby="[about-heading-id]">
-      <h2 id="[about-heading-id]">[Section heading]</h2>
-      <p>[Paragraph]</p>
-      <p><a href="[path/to/page.html]" class="btn-secondary">[Button text]</a></p>
-    </section>
-
-    <!-- Pattern: FAQ -->
-    <section id="[faq-id]" class="faq" aria-labelledby="[faq-heading-id]">
-      <h2 id="[faq-heading-id]">[Section heading]</h2>
-
-      <details>
-        <summary>[Question]</summary>
-        <p>[Answer]</p>
-      </details>
+    <section id="license-note" aria-labelledby="note-heading">
+      <h2 id="note-heading">Note</h2>
+      <p>
+        Intellecta provides educational resources. Use the labels (Draft, Reviewed and/or Verified) to determine the
+        extent to which lessons have been reviewed. Please notify us of anything which appears to be incorrect. Note
+        that while Intellecta resources are made available as they are, Draft resources may contain errors. Full
+        license details can be found at <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">creativecommons.org/licenses/by-sa/4.0/legalcode</a>.
+      </p>
     </section>
 
   </main>
 
   <footer>
     <nav aria-label="Footer navigation">
-      <a href="../../pages/general/contribute.html">Contributing</a>
-      <a href="../../pages/general/discussion.html">Discussion</a>
-      <a href="../../pages/general/library.html">Library</a>
-      <a href="../../pages/general/governance.html">Governance</a>
-      <a href="../../pages/general/achievements.html">Achievements</a>
-      <a href="../../pages/general/mission.html">Our Mission</a>
-      <a href="../../pages/general/license.html">License</a>
-      <a href="pages\general\socials_contacts.html">Socials and Contacts</a>
+      <a href="contribute.html">Contributing</a>
+      <a href="discussion.html" data-planned="Discussion">Discussion</a>
+      <a href="library.html" data-planned="Library">Library</a>
+      <a href="governance.html">Governance</a>
+      <a href="achievements.html" data-planned="Achievements">Achievements</a>
+      <a href="mission.html">Our Mission</a>
+      <a href="license.html">License</a>
+      <a href="socials_contacts.html" data-planned="Socials and Contacts">Socials and Contacts</a>
       <a href="#top">Back to top</a>
     </nav>
-    <p>&copy; 2026 Intellecta. Built by the curious, made for the curious</p>
+    <p>&copy; 2026 Intellecta. Built by the curious, made for the curious.</p>
   </footer>
 
+  <script src="../../js/general/coming_soon.js" data-join="contribute.html" defer></script>
 </body>
 </html>
