@@ -1,10 +1,4 @@
-/* =========================================================
-   Intellecta | Fueling Curiosity
-   One shared stylesheet. Navy base, gold for titles,
-   slogans and links, blue for the main buttons.
-   ========================================================= */
 
-/* ---------- Palette ---------- */
 :root {
   --text: #00193a;
   --surface: #ffffff;
@@ -20,7 +14,7 @@
   --soft: #cbd5e1;
 }
 
-/* ---------- Base ---------- */
+
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
@@ -48,7 +42,7 @@ body {
 main > section { padding: 2.5rem 0; border-top: 1px solid var(--line); }
 main > section.hero { border-top: none; }
 
-/* anchor targets land with a little room above them */
+
 #glance, #courses, #library, #how-it-works, #achievements, #potential, #status,
 #about, #contribute, #discussion, #faq,
 #help-needed, #ways-to-help, #lesson-format, #how-it-moves, #standards,
@@ -59,7 +53,6 @@ main section > ul,
 main section > ol,
 main details > p { max-width: 46em; }
 
-/* ---------- Headers ---------- */
 h1, h2, h3, h4, h5, h6,
 .brand {
   font-family: "Lato", "Helvetica Neue", Arial, sans-serif;
@@ -113,7 +106,7 @@ li::marker { color: gold; }
 }
 .skip-link:focus { left: 8px; color: #000; }
 
-/* ---------- Buttons ---------- */
+
 button,
 .btn-primary,
 .btn-secondary {
@@ -146,7 +139,6 @@ button {
 .btn-secondary:hover,
 button:hover { background: rgba(255, 215, 0, 0.12); }
 
-/* ---------- Navbar ---------- */
 .navbar {
   display: flex;
   flex-wrap: wrap;
