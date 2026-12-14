@@ -3,111 +3,165 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Intellecta offers free, interactive lessons that take you from foundational intuition to mastery in advanced STEM and the philosophy of science and technology." />
-  <title>Intellecta | Fueling Curiousity</title>
+  <meta name="description" content="Intellecta is a free, community-built learning platform that takes you from first intuition to university-level mastery in STEM and the philosophy of science. Now in alpha, starting with Calculus I and Classical Physics." />
+  <meta name="theme-color" content="#00193a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Intellecta" />
+  <meta property="og:title" content="Intellecta | Fueling Curiosity" />
+  <meta property="og:description" content="Free, interactive lessons from first intuition to university-level mastery in STEM and the philosophy of science. Now in alpha, starting with Calculus I and Classical Physics." />
+  <meta name="twitter:card" content="summary" />
+  <title>Intellecta | Fueling Curiosity</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300193a'/%3E%3Ctext x='32' y='46' font-size='42' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='gold'%3EI%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lato:wght@700&amp;display=swap" />
   <link rel="stylesheet" href="css/style.css" />
-  <link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body id="top">
 
-
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-
   <header class="navbar">
-    <nav aria-label="Main navigation" class="navbar">
-    <ul id="nav-list">
-        <li><a href="pages\general\contribute.html" class="brand">Contributing</a></li>
-        <li><a href="pages\general\discussion.html">Discussion</a></li>
-        <li> <a href="pages\general\library.html">Library</a></li>
-        <li><a href="pages\general\governance.html">Governance</a></li>
-        <li><a href="pages\general\achievements.html">Achievements</a></li>
-        <li><a href="pages\general\mission.html">Our Mission</a></li>
-        <li> <a href="pages\general\license.html">License</a></li>
-        <li> <a href="pages\general\socials_contacts.html">Socials and Contacts</a></li>
-    </ul>
+    <a href="index.html" class="brand">Intellecta</a>
+    <nav aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="pages/general/contribute.html">Contributing</a></li>
+        <li><a href="pages/general/discussion.html" data-planned="Discussion">Discussion</a></li>
+        <li><a href="pages/general/library.html" data-planned="Library">Library</a></li>
+        <li><a href="pages/general/governance.html" data-planned="Governance">Governance</a></li>
+        <li><a href="pages/general/achievements.html" data-planned="Achievements">Achievements</a></li>
+        <li><a href="pages/general/mission.html" data-planned="Our Mission">Our Mission</a></li>
+        <li><a href="pages/general/license.html" data-planned="License">License</a></li>
+        <li><a href="pages/general/socials_contacts.html" data-planned="Socials and Contacts">Socials and Contacts</a></li>
+      </ul>
     </nav>
   </header>
 
- 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1">
 
-   
-    <section class="hero">
-      <h1 id="title">Intellecta | Fueling Curiousity</h1>
-      <p>
-        Free, interactive lessons designed to take you from foundational intuition
-        to mastery in Science, Technology, Engineering, and Mathematics.
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">Intellecta | Fueling Curiosity</h1>
+      <p class="lead">
+        Free, interactive lessons designed to take you from foundational intuition to mastery in Science, Technology,
+        Engineering, and Mathematics.
       </p>
       <p>
-        Every lesson has an article, exercises, and even possibly a video. Every step you master earns you progress, and
+        Every lesson has an article, exercises, and possibly a video. Every step you master earns you progress, and
         every course, pathway, and rank has its own achievement.
       </p>
-      <a href="#courses" class="btn-primary">Explore Courses</a>
-      <a href="#achievements" class="btn-secondary">See the Achievements</a>
-      <form action="pages\general\placement.html" method="get">
-        <button type="submit" class="btn-primary">Take the placement diagnostic</button>
-      </form>
+      <p class="phase-note">
+        <strong>Alpha &middot; Phase 1:</strong> We are actively building our foundational Calculus I and Classical
+        Physics units first, and we are looking for founding contributors to help write our opening courses.
+        Want in? <a href="pages/general/contribute.html">Here is how to help.</a>
+      </p>
+      <p>
+        <a href="#courses" class="btn-primary">Explore Courses</a>
+        <a href="#achievements" class="btn-secondary">See the Achievements</a>
+        <a href="pages/general/placement.html" data-planned="The placement diagnostic" class="btn-secondary">Take the placement diagnostic</a>
+      </p>
+
+      <figure id="figure">
+        <figcaption>
+          Figure 1. The area under f(x) = x&sup2; from 0 to 2, estimated with rectangles. Pick which corner touches
+          the curve, then make the rectangles thinner. Because x&sup2; is increasing here, left rectangles fall short
+          and right rectangles overshoot. Slide all the way to Thin to see what the rectangles become.
+        </figcaption>
+        <noscript><p class="noscript-note">The interactive graph needs JavaScript. Everything else on this page works without it.</p></noscript>
+        <canvas id="riem" role="img" aria-label="Graph of f(x) = x squared from 0 to 2 with blue rectangles estimating the area under the curve"></canvas>
+        <p class="rout" id="rout" aria-live="polite"></p>
+        <div class="rrow">
+          <span id="sidelab">Rectangle height from the:</span>
+          <span id="sides" role="group" aria-labelledby="sidelab">
+            <button type="button" class="chip" data-side="left" aria-pressed="true">Left endpoint</button>
+            <button type="button" class="chip" data-side="right" aria-pressed="false">Right endpoint</button>
+          </span>
+        </div>
+        <label for="nsl">Rectangle width: <strong id="wv"></strong> <span id="nct"></span></label>
+        <input type="range" id="nsl" min="1" max="100" step="1" value="4" />
+        <div class="ends" aria-hidden="true"><span>Wide</span><span>Thin</span></div>
+      </figure>
     </section>
 
-   
+    <section id="glance" class="glance" aria-labelledby="glance-heading">
+      <h2 id="glance-heading">Intellecta at a Glance</h2>
+      <p>
+        The short version of what Intellecta is meant to be. Everything in this table is the plan, not a count of
+        finished work, and the section called Where We Are Today is honest about the difference.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <caption>The plan for Intellecta</caption>
+          <thead>
+            <tr>
+              <th scope="col">What</th>
+              <th scope="col">Planned</th>
+              <th scope="col">Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Subjects</th><td>6</td><td>Mathematics, Physics, Chemistry, Programming, Aerospace &amp; Engineering, Philosophy of Science &amp; Technology</td></tr>
+            <tr><th scope="row">Courses</th><td>68</td><td>Semester-scale, each split into units and lessons</td></tr>
+            <tr><th scope="row">Pathways</th><td>7</td><td>Each one ends in a named achievement</td></tr>
+            <tr><th scope="row">Build-along projects</th><td>14</td><td>From a STEM calculator to a complete space mission simulator</td></tr>
+            <tr><th scope="row">Achievement ranks</th><td>4</td><td>Intuitive, Elite, Mastery, Intellectual</td></tr>
+            <tr><th scope="row">Cost</th><td>Free</td><td>Progress is saved in your own browser by default</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <section id="courses" class="catalog" aria-labelledby="pathways-heading">
       <h2 id="pathways-heading">Our Pathways</h2>
       <p>
-        A pathway is a curated route through the Library. Completing a whole pathway earns a named achievement
-        at the highest rank.
+        A pathway is a curated route through the Library. Completing a whole pathway earns a named achievement at the
+        highest rank.
       </p>
 
       <div class="course-grid">
-       
         <article class="pathways">
           <h3>The Mathematician</h3>
           <p>Build a rigorous understanding of mathematics within this subject, starting at Calculus.</p>
           <p class="pathway-reward">Completing this pathway earns the Euler Achievement.</p>
-          <a href="pages\learning\mathematics\calc_I\calc_I_overview.html">Start Learning &rarr;</a>
+          <a href="pages/learning/mathematics/calc_I/calc_I_overview.html" aria-label="Start learning the Mathematician pathway">Start Learning &rarr;</a>
         </article>
 
-    
         <article class="pathways">
           <h3>The Physicist</h3>
           <p>From Classical Mechanics to General Relativity, learn exactly how the world works, from particles to black holes.</p>
           <p class="pathway-reward">Completing the Classical Physics Pathway earns the Newton Achievement. Completing the Modern Physics Pathway earns the Einstein Achievement.</p>
-          <a href="pages/lesson.html">Start Learning &rarr;</a>
+          <a href="pages/lesson.html" data-planned="The Physicist pathway" aria-label="Start learning the Physicist pathway">Start Learning &rarr;</a>
         </article>
 
-  
         <article class="pathways">
           <h3>The Chemist</h3>
-          <p>Commonly described as the study of change, chemistry will allow you to understand why different substances turn into another.</p>
+          <p>Commonly described as the study of change, chemistry will allow you to understand why one substance turns into another.</p>
           <p class="pathway-reward">Completing this pathway earns the Lavoisier Achievement.</p>
-          <a href="pages/lesson.html">Start Learning &rarr;</a>
+          <a href="pages/lesson.html" data-planned="The Chemist pathway" aria-label="Start learning the Chemist pathway">Start Learning &rarr;</a>
         </article>
 
         <article class="pathways">
           <h3>The Engineer</h3>
           <p>Apply physics and mathematics to real-world systems, mechanics, and simulation modeling.</p>
           <p class="pathway-reward">Completing the Aerospace Pathway earns the Tsiolkovsky Achievement.</p>
-          <a href="pages/lesson.html">Start Learning &rarr;</a>
+          <a href="pages/lesson.html" data-planned="The Engineer pathway" aria-label="Start learning the Engineer pathway">Start Learning &rarr;</a>
         </article>
 
-       
         <article class="pathways">
           <h3>Programming</h3>
-          <p>Apply problem-solving skills here that will not just stick in programming, but in life in general.</p>
+          <p>Apply problem-solving skills here that will stick with you, not just in programming but in life in general.</p>
           <p class="pathway-reward">Completing this pathway earns the Ritchie Achievement.</p>
-          <a href="pages/lesson.html">Start Learning &rarr;</a>
+          <a href="pages/lesson.html" data-planned="The Programming pathway" aria-label="Start learning the Programming pathway">Start Learning &rarr;</a>
         </article>
 
         <article class="pathways">
           <h3>The Philosopher</h3>
           <p>Learn to reason carefully about knowledge, science, mathematics, and the ethics of technology and space.</p>
           <p class="pathway-reward">Completing this pathway earns the Aristotle Achievement.</p>
-          <a href="pages/lesson.html">Start Learning &rarr;</a>
+          <a href="pages/lesson.html" data-planned="The Philosopher pathway" aria-label="Start learning the Philosopher pathway">Start Learning &rarr;</a>
         </article>
       </div>
 
-
-      <form action="pages/lesson.html" method="get" class="pathway-chooser">
+      <form action="pages/lesson.html" method="get" class="pathway-chooser" data-planned="Pathway pages">
         <fieldset>
           <legend>Not sure where to start?</legend>
           <label for="pathway-choice">Choose a pathway</label>
@@ -125,20 +179,20 @@
       </form>
     </section>
 
-  
     <section id="library" class="library" aria-labelledby="library-heading">
       <h2 id="library-heading">The Library</h2>
       <p>
         The Library is organized by subject, so you can learn in any order that fits you, as long as you have the
         prerequisites. Each subject contains courses. Each course contains units, and each unit contains lessons.
-        Units and lessons are being added one course at a time. We are an expanding project, so as of now the only engineering course we offer is aerospace, but of course as we grow we will add more topics in all of disciplines.
+        Units and lessons are being added one course at a time. We are an expanding project, so as of now the only
+        engineering course we offer is aerospace, but as we grow we will add more topics in all disciplines.
       </p>
       <p>Select a subject to see its courses.</p>
 
       <details>
         <summary>Mathematics (12 courses plus potential advanced topics)</summary>
         <ul>
-          <li><a href="pages\learning\mathematics\calc_I\calc_I_overview.html">Calculus I</a></li>
+          <li><a href="pages/learning/mathematics/calc_I/calc_I_overview.html">Calculus I</a></li>
           <li>Calculus II</li>
           <li>Calculus III</li>
           <li>Linear Algebra I</li>
@@ -146,24 +200,18 @@
           <li>Vector Calculus</li>
           <li>Probability &amp; Statistics</li>
           <li>Real Analysis I</li>
-          <li>Complex Anaysis</li>
+          <li>Complex Analysis</li>
           <li>Numerical Methods &amp; Optimization</li>
           <li>ODE II &amp; Introductory PDEs</li>
           <li>Numerical Linear Algebra</li>
           <li>
-            Possible advanced mathematics topics like:
-          <ul>
-            <li>
-              Differntial Geometry
-            </li>
-            <li>
-              Tensor Calculus
-            </li>
-            <li>
-              Proof Based Combinatorics
-            </li>
-          </ul>
-        </li>
+            Possible advanced topics, like:
+            <ul>
+              <li>Differential Geometry</li>
+              <li>Tensor Calculus</li>
+              <li>Proof Based Combinatorics</li>
+            </ul>
+          </li>
         </ul>
       </details>
 
@@ -256,8 +304,9 @@
       <details>
         <summary>Projects: build-along guides (14 projects)</summary>
         <p>
-          Projects are things you build, not problem sets. They serve as a test of knowledge before moving on, recommended to do the projects for experience with what you've just learnt. 
-          Projects are programmed, but support will soon come out for real life projects.
+          Projects are things you build, not problem sets. They serve as a test of knowledge before moving on, and we
+          recommend doing them for experience with what you have just learned. Projects are programmed for now, but
+          support for real-life projects is coming soon.
         </p>
         <ol>
           <li>STEM Calculator</li>
@@ -278,16 +327,15 @@
       </details>
 
       <p>
-        <a href="pages/library.html" class="btn-secondary">Browse the full Library</a>
+        <a href="pages/general/library.html" data-planned="Library" class="btn-secondary">Browse the full Library</a>
       </p>
     </section>
 
-    <!-- How the site works -->
     <section id="how-it-works" class="how-it-works" aria-labelledby="how-heading">
       <h2 id="how-heading">How Intellecta Works</h2>
       <p>
-        Intellecta combines the rigor and depth of LibreTexts with the interactivity and approachability of
-        Khan Academy.
+        Intellecta combines the rigor and depth of LibreTexts with the interactivity and approachability of Khan
+        Academy. Here is how it is designed to work.
       </p>
 
       <h3>The structure</h3>
@@ -300,18 +348,24 @@
 
       <h3>Inside every lesson</h3>
       <dl>
-        <dt><strong>Article</strong></dt>
+        <dt>Article</dt>
         <dd>
-          Choose your depth. The Intuition tab explains the idea in plain language with visuals and simulations, focused on getting you to understand the concept. 
-          The Standard tab adds definitions and worked examples, focused on having you beign able to apply the concept you have learnt with formulas, definitions, etc. 
-          The Rigorous tab adds precise statements, proofs, and derivations, for those who already know the topic but want to understand how <i><strong>exactly</strong></i> it works.
+          Every article follows the same order, so you always know where to look. It starts with the idea, explained
+          in plain language with visuals and simulations that ask you to predict before they show you the result. Next
+          comes a worked example, so you can see the concept applied with formulas, definitions, and every step shown.
+          It ends with the general result, the precise statement of how it works.
         </dd>
-        <dt><strong>Exercises</strong></dt>
+        <dt>Exercises</dt>
         <dd>
           Practice in four tiers: Basic, Intermediate, Advanced, and Challenge. Every problem gives instant feedback,
           a hint ladder, and a full worked solution.
         </dd>
-        <dt><strong>Video</strong></dt>
+        <dt>Optional extras</dt>
+        <dd>
+          Some lessons add a &ldquo;Why this works&rdquo; section for those who want to see exactly how it works, or a
+          &ldquo;Common mistakes&rdquo; section.
+        </dd>
+        <dt>Video</dt>
         <dd>
           A short explainer of three to eight minutes. Videos are optional, and no lesson depends on one.
         </dd>
@@ -337,18 +391,17 @@
       <h3>Three ways to learn</h3>
       <ul>
         <li><strong>Pathway mode:</strong> follow a curated sequence of courses tailored to your chosen career.</li>
-        <li><strong>Free browse:</strong> pick any course given by Intellecta, either for review, a class, etc.</li>
-        <li><strong>Skill practice:</strong> drill a single skill whenever you want for practice and review.</li>
+        <li><strong>Free browse:</strong> pick any course offered by Intellecta, whether for review, a class, or just curiosity.</li>
+        <li><strong>Skill practice:</strong> drill a single skill whenever you want, for practice and review.</li>
       </ul>
       <p>
         Not sure where you fit? Take the placement diagnostic. It is a short quiz that recommends a starting course
         and flags skills to review first.
       </p>
-      <form action="pages/placement.html" method="get">
-        <button type="submit">Take the placement diagnostic</button>
-      </form>
+      <p>
+        <a href="pages/general/placement.html" class="btn-primary" data-planned="The placement diagnostic">Take the placement diagnostic</a>
+      </p>
     </section>
-
 
     <section id="achievements" class="achievements" aria-labelledby="achievements-heading">
       <h2 id="achievements-heading">The Achievement System</h2>
@@ -358,45 +411,47 @@
       </p>
 
       <h3>Four Ranks</h3>
-      <table>
-        <caption>Achievement ranks from first steps to original contribution</caption>
-        <thead>
-          <tr>
-            <th scope="col">Rank</th>
-            <th scope="col">Focus</th>
-            <th scope="col">Core achievements</th>
-            <th scope="col">Course achievements</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Intuitive</th>
-            <td>Building understanding and trying things out</td>
-            <td>15</td>
-            <td>7</td>
-          </tr>
-          <tr>
-            <th scope="row">Elite</th>
-            <td>Consistent, high-quality work across courses</td>
-            <td>15</td>
-            <td>19</td>
-          </tr>
-          <tr>
-            <th scope="row">Mastery</th>
-            <td>Depth, rigor, and the ability to explain and build</td>
-            <td>15</td>
-            <td>24</td>
-          </tr>
-          <tr>
-            <th scope="row">Intellectual</th>
-            <td>Connecting fields, asking original questions, the most rigorous of the rigorous work, and giving back</td>
-            <td>15</td>
-            <td>14</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrap">
+        <table>
+          <caption>Achievement ranks from first steps to original contribution</caption>
+          <thead>
+            <tr>
+              <th scope="col">Rank</th>
+              <th scope="col">Focus</th>
+              <th scope="col">Core achievements</th>
+              <th scope="col">Course achievements</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Intuitive</th>
+              <td>Building understanding and trying things out</td>
+              <td>15</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <th scope="row">Elite</th>
+              <td>Consistent, high-quality work across courses</td>
+              <td>15</td>
+              <td>19</td>
+            </tr>
+            <tr>
+              <th scope="row">Mastery</th>
+              <td>Depth, rigor, and the ability to explain and build</td>
+              <td>15</td>
+              <td>24</td>
+            </tr>
+            <tr>
+              <th scope="row">Intellectual</th>
+              <td>Connecting fields, asking original questions, the most rigorous of the rigorous work, and giving back</td>
+              <td>15</td>
+              <td>14</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-      <p>Select a rank to see its core achievements.</p>
+      <p>Pick a rank to see its core achievements.</p>
 
       <details>
         <summary>Intuitive core achievements</summary>
@@ -484,97 +539,205 @@
 
       <h3>Main pathway achievements</h3>
       <p>
-        Fully completing a pathway earns a named achievement. Every main pathway achievement is Intellectual rank.
+        Fully completing a pathway earns a named achievement, and every main pathway achievement is Intellectual rank.
       </p>
-      <table>
-        <caption>Main pathway achievements</caption>
-        <thead>
-          <tr>
-            <th scope="col">Achievement</th>
-            <th scope="col">How it is earned</th>
-            <th scope="col">Rank</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Euler Achievement</th>
-            <td>Fully complete the Mathematician Pathway.</td>
-            <td>Intellectual</td>
-          </tr>
-          <tr>
-            <th scope="row">Tsiolkovsky Achievement</th>
-            <td>Fully complete the Aerospace Pathway.</td>
-            <td>Intellectual</td>
-          </tr>
-          <tr>
-            <th scope="row">Newton Achievement</th>
-            <td>Fully complete the Classical Physics Pathway.</td>
-            <td>Intellectual</td>
-          </tr>
-          <tr>
-            <th scope="row">Einstein Achievement</th>
-            <td>Fully complete the Modern Physics Pathway.</td>
-            <td>Intellectual</td>
-          </tr>
-          <tr>
-            <th scope="row">Lavoisier Achievement</th>
-            <td>Fully complete the Chemistry Pathway.</td>
-            <td>Intellectual</td>
-          </tr>
-          <tr>
-            <th scope="row">Ritchie Achievement</th>
-            <td>Fully complete the Programming Pathway.</td>
-            <td>Intellectual</td>
-          </tr>
-          <tr>
-            <th scope="row">Aristotle Achievement</th>
-            <td>Fully complete the Philosophy Pathway.</td>
-            <td>Intellectual</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrap">
+        <table>
+          <caption>Main pathway achievements</caption>
+          <thead>
+            <tr>
+              <th scope="col">Achievement</th>
+              <th scope="col">How it is earned</th>
+              <th scope="col">Rank</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Euler Achievement</th>
+              <td>Fully complete the Mathematician Pathway.</td>
+              <td>Intellectual</td>
+            </tr>
+            <tr>
+              <th scope="row">Tsiolkovsky Achievement</th>
+              <td>Fully complete the Aerospace Pathway.</td>
+              <td>Intellectual</td>
+            </tr>
+            <tr>
+              <th scope="row">Newton Achievement</th>
+              <td>Fully complete the Classical Physics Pathway.</td>
+              <td>Intellectual</td>
+            </tr>
+            <tr>
+              <th scope="row">Einstein Achievement</th>
+              <td>Fully complete the Modern Physics Pathway.</td>
+              <td>Intellectual</td>
+            </tr>
+            <tr>
+              <th scope="row">Lavoisier Achievement</th>
+              <td>Fully complete the Chemistry Pathway.</td>
+              <td>Intellectual</td>
+            </tr>
+            <tr>
+              <th scope="row">Ritchie Achievement</th>
+              <td>Fully complete the Programming Pathway.</td>
+              <td>Intellectual</td>
+            </tr>
+            <tr>
+              <th scope="row">Aristotle Achievement</th>
+              <td>Fully complete the Philosophy Pathway.</td>
+              <td>Intellectual</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <h3>Course achievements</h3>
       <p>
-        Every course has its own named achievement, earned by passing every unit and scoring at least 90% on the
-        course mastery exam. For example, completing Electricity &amp; Circuits earns the Faraday Achievement.
-        Each course achievement is ranked by how hard the course is, so Python Foundations sits at a different
-        rank than Astrodynamics. There are 64 named course achievements so far.
+        Every course has its own named achievement. You earn it by passing every unit and scoring at least 90% on the
+        course mastery exam. For example, finishing Electricity &amp; Circuits earns the Faraday Achievement. Each one
+        is ranked by how demanding the course is, so Python Foundations sits at a different rank than Astrodynamics.
+        There are 64 named course achievements so far.
       </p>
-
       <p>
-        <a href="pages/achievements.html" class="btn-secondary">See every achievement</a>
+        <a href="pages/general/achievements.html" data-planned="Achievements" class="btn-secondary">See every achievement</a>
       </p>
     </section>
 
-    <!-- Mission / About Section -->
+    <section id="potential" class="potential" aria-labelledby="potential-heading">
+      <h2 id="potential-heading">What Intellecta Could Become</h2>
+      <p>
+        This is the long-term picture. Most of it is not built yet, and we would rather say that plainly than dress it up.
+      </p>
+
+      <h3>One free path, start to finish</h3>
+      <p>
+        Someone could begin at Calculus I and, course by course, work their way to Orbital Mechanics or Quantum
+        Chemistry without leaving the site, with every prerequisite mapped out along the way.
+      </p>
+
+      <h3>Lessons you can actually trust</h3>
+      <p>
+        Every lesson is labeled Draft, Reviewed, or Verified, so it is clear how closely it has been checked. Over time
+        the Library should get more reliable, not just bigger.
+      </p>
+
+      <h3>Subjects that talk to each other</h3>
+      <p>
+        With math, physics, chemistry, programming, engineering, and philosophy in one place, a lesson on orbits can
+        point back to the calculus behind it, and an ethics course can ask what we should do with the physics.
+      </p>
+
+      <h3>Learning by building</h3>
+      <p>
+        Fourteen build-along projects take you from a STEM calculator up to a complete space mission simulator, so
+        skills get used and not just tested.
+      </p>
+
+      <h3>Room to grow</h3>
+      <p>
+        More engineering fields, advanced math like differential geometry and tensor calculus, and hands-on real-life
+        projects are all on the list. What gets added next depends on who shows up and what they care about.
+      </p>
+
+      <h3>Learning that respects you</h3>
+      <p>
+        No rewards for speed, no daily streaks, and no videos you have to watch. Credit comes from showing you
+        understand something.
+      </p>
+    </section>
+
+    <section id="status" class="status" aria-labelledby="status-heading">
+      <h2 id="status-heading">Where We Are Today</h2>
+      <p>
+        We would rather show you exactly where things stand than pretend Intellecta is finished. It is early, it is
+        real, and every piece below is open to being shaped by the people who join.
+      </p>
+      <div class="status-grid">
+        <article class="status-card status-built">
+          <h3>Built</h3>
+          <ul>
+            <li>This home page</li>
+            <li>The Calculus I overview page</li>
+            <li>The contributing page</li>
+            <li>The interactive integral graph at the top of this page</li>
+          </ul>
+        </article>
+        <article class="status-card status-now">
+          <h3>Building now (Phase 1)</h3>
+          <ul>
+            <li>Calculus I, end to end</li>
+            <li>The Classical Physics units</li>
+            <li>One complete lesson to use as the template for every other lesson</li>
+          </ul>
+        </article>
+        <article class="status-card status-planned">
+          <h3>Planned</h3>
+          <ul>
+            <li>The rest of the Library</li>
+            <li>The placement diagnostic and the achievement system</li>
+            <li>Progress tracking in your browser</li>
+            <li>The pages in the menu above</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
     <section id="about" class="mission" aria-labelledby="mission-heading">
       <h2 id="mission-heading">Why Intellecta?</h2>
       <p>
-        Intellecta is a community-driven learning platform built to bridge the gap
-        between introductory science and advanced university-level problem solving.
+        Intellecta is a community-driven learning platform built to bridge the gap between introductory science and
+        advanced, university-level problem solving.
       </p>
+
+      <figure class="quote-figure">
+        <blockquote class="quote">
+          <p>All human beings by nature desire to know.</p>
+        </blockquote>
+        <figcaption>Aristotle, <cite>Metaphysics</cite>, Book I</figcaption>
+      </figure>
+
       <p>
         Everything is designed to be accessible: interactive lessons work with a keyboard, images have text
         descriptions, and videos come with captions and transcripts, tailored to every type of learning.
       </p>
       <p>
-        Every lesson carries a status of Draft, Reviewed, or Verified, so you always know how closely it has been
-        checked. If you find a mistake, every page has a report-a-problem link, and anyone can contribute lessons,
-        exercises, and corrections.
+        Every lesson will carry a status of Draft, Reviewed, or Verified, so you always know how closely it has been
+        checked. If you find a mistake, every page will have a report-a-problem link, and anyone can contribute
+        lessons, exercises, and corrections.
       </p>
       <p>
-        <a href="pages/contribute.html" class="btn-secondary">Learn how to contribute</a>
+        <a href="pages/general/contribute.html" class="btn-secondary">Learn how to contribute</a>
       </p>
     </section>
+
+    <section id="contribute" class="contribute" aria-labelledby="contribute-heading">
+      <h2 id="contribute-heading">How to Contribute</h2>
+      <p>
+        Intellecta is built by volunteers, one course at a time. If you want to help, here are the main ways in:
+      </p>
+      <ul>
+        <li>Report a mistake or a confusing explanation.</li>
+        <li>Write or improve an exercise, hints and worked solution included.</li>
+        <li>Draft a lesson in the lesson format.</li>
+        <li>Review someone else&rsquo;s lesson for correctness and clarity.</li>
+        <li>Build an interactive explorer, or help with accessibility.</li>
+      </ul>
+      <p>
+        Right now the work is focused on Calculus I and Classical Physics, so that is where help goes the furthest.
+      </p>
+      <p>
+        <a href="pages/general/contribute.html" class="btn-secondary">Read the full contributing guide</a>
+      </p>
+    </section>
+
     <section id="discussion" aria-labelledby="discussion-heading">
-      <h2 id=""mission-heading>Discussion</h2>
-      <p>Further discussion about the courses in Intellecta and Intellecta itself is found <a href="pages/general/discussion.html">here</a>
+      <h2 id="discussion-heading">Discussion</h2>
+      <p>
+        Further discussion about the courses in Intellecta, and about Intellecta itself, is found on the
+        <a href="pages/general/discussion.html" data-planned="Discussion">discussion page</a>.
       </p>
-
     </section>
 
-    <!-- Frequently Asked Questions -->
     <section id="faq" class="faq" aria-labelledby="faq-heading">
       <h2 id="faq-heading">Frequently Asked Questions</h2>
 
@@ -615,23 +778,50 @@
           By default, your progress is stored in your own browser. Accounts may be added later as an optional feature.
         </p>
       </details>
+
+      <details>
+        <summary>What phase is Intellecta in?</summary>
+        <p>
+          We are in alpha. Our first priority is the foundational Calculus I and Classical Physics units, and the rest
+          of the Library is planned.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I help build Intellecta?</summary>
+        <p>
+          Yes, and you can start small: report an error, suggest an exercise, or help draft a lesson.
+          <a href="pages/general/contribute.html">Here is how it works.</a>
+        </p>
+      </details>
+
+      <details>
+        <summary>I am not a professor. Can I still help?</summary>
+        <p>
+          Yes. A typo, an unclear explanation, a hint that does not help, or an accessibility problem are all real
+          contributions. Care about getting it right and you already qualify.
+        </p>
+      </details>
     </section>
 
   </main>
 
   <footer>
     <nav aria-label="Footer navigation">
-      <a href="pages\general\contribute.html" class="brand">Contributing</a>
-        <a href="pages\general\discussion.html">Discussion</a>
-         <a href="pages\general\library.html">Library</a>
-        <a href="pages\general\governance.html">Governance</a>
-        <a href="pages\general\achievements.html">Achievements</a>
-        <a href="pages\general\mission.html">Our Mission</a>
-         <a href="pages\general\license.html">License</a>
-         <a href="pages\general\socials_contacts.html">Socials and Contacts</a>
+      <a href="pages/general/contribute.html">Contributing</a>
+      <a href="pages/general/discussion.html" data-planned="Discussion">Discussion</a>
+      <a href="pages/general/library.html" data-planned="Library">Library</a>
+      <a href="pages/general/governance.html" data-planned="Governance">Governance</a>
+      <a href="pages/general/achievements.html" data-planned="Achievements">Achievements</a>
+      <a href="pages/general/mission.html" data-planned="Our Mission">Our Mission</a>
+      <a href="pages/general/license.html" data-planned="License">License</a>
+      <a href="pages/general/socials_contacts.html" data-planned="Socials and Contacts">Socials and Contacts</a>
+      <a href="#top">Back to top</a>
     </nav>
-    <p>&copy; 2026 Intellecta. Built by the curious, made for the curious</p>
+    <p>&copy; 2026 Intellecta. Built by the curious, made for the curious.</p>
   </footer>
 
+  <script src="js/general/coming_soon.js" data-join="#contribute" defer></script>
+  <script src="js/general/riemann.js" defer></script>
 </body>
 </html>
